@@ -1,0 +1,6 @@
+[submodule "components/mmt-studio-5g6g-ha"]
+	path = components/mmt-studio-5g6g-ha
+	url = https://github.com/frmcs-ai/sa-core.git
+[submodule "components/mmt-studio-sa-tester"]
+	path = components/mmt-studio-sa-tester
+	url = https://github.com/TelcoFoundry/sa-tester.git
